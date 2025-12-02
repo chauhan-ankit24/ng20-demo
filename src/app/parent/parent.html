@@ -1,0 +1,4 @@
+<p>parent works!</p>
+<!-- Value in parent component: <input type="text" #Inputvalue (keyup)="0" /> -->
+ Value received from child component: {{childValue}}
+<app-child (childValue)="getData($event)"></app-child>
