@@ -9,8 +9,13 @@ import { Child } from '../child/child';
 })
 export class Parent {
   childValue: string = '';
-  
+  isMale: boolean = true;
+
   getData(value: string) {
     this.childValue = value;
+  }
+
+  toggleGender(value: boolean) {
+    this.isMale = value;
   }
 }

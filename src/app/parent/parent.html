@@ -1,4 +1,16 @@
 <p>parent works!</p>
 <!-- Value in parent component: <input type="text" #Inputvalue (keyup)="0" /> -->
- Value received from child component: {{childValue}}
+Value received from child component: {{ childValue }}
 <app-child (childValue)="getData($event)"></app-child>
+<br />
+<br />
+<br />
+<!-- structure directive -->
+
+<input type="radio" name="gender" checked (click)="toggleGender(true)" />Male
+<input type="radio" name="gender" (click)="toggleGender(false)" />Female 
+@if (isMale) {
+<h3>I am Male</h3>
+}@else {
+<h3>I am female</h3>
+}
